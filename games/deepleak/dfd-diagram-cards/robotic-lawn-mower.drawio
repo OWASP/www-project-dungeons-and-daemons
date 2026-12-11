@@ -1,0 +1,181 @@
+<mxfile host="app.diagrams.net" agent="OWASP Dungeons and Daemons">
+  <diagram name="Robotic Lawn Mower" id="robotic-lawn-mower">
+    <mxGraphModel dx="1823" dy="1156" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="hdr-title" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontStyle=1;fontColor=#1a1a1a;" value="Robotic Lawn Mower — Level 1 DFD" vertex="1">
+          <mxGeometry height="36" width="960" x="30" y="16" as="geometry" />
+        </mxCell>
+        <mxCell id="hdr-sub" parent="1" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=13;fontStyle=2;fontColor=#555555;" value="L0 Security Boundary: Building Services &amp; Maintenance" vertex="1">
+          <mxGeometry height="32" width="620" x="1000" y="18" as="geometry" />
+        </mxCell>
+        <mxCell id="tb-main" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#b85450;strokeWidth=2;dashed=1;dashPattern=10 8;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;fontSize=13;fontStyle=1;fontColor=#b85450;container=0;pointerEvents=0;" value="&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;Trust Boundary: Robotic Lawn Mower (Raspberry Pi + ESP32 / Outdoor Cellular &amp;amp; Wi-Fi)" vertex="1">
+          <mxGeometry height="870" width="960" x="310" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="tb-right" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#6c8ebf;strokeWidth=2;dashed=1;dashPattern=10 8;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;fontSize=13;fontStyle=1;fontColor=#4a6b94;container=0;pointerEvents=0;" value="Trust Boundary: Shared Multi-Tenant Cloud &amp; VoIP" vertex="1">
+          <mxGeometry height="510" width="315" x="1315" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-box" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#cccccc;strokeWidth=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=6;fontSize=12;fontStyle=1;fontColor=#333333;container=0;pointerEvents=0;" value="DFD Notation (Yourdon-DeMarco)" vertex="1">
+          <mxGeometry height="250" width="240" x="30" y="885" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-ext" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="External Entity" vertex="1">
+          <mxGeometry height="34" width="200" x="50" y="919" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-proc" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="Process" vertex="1">
+          <mxGeometry height="42" width="200" x="50" y="965" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-store" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=0;right=0;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="Data Store" vertex="1">
+          <mxGeometry height="34" width="200" x="50" y="1021" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-tb" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#b85450;strokeWidth=2;dashed=1;dashPattern=10 8;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;fontSize=13;fontStyle=1;fontColor=#b85450;container=0;pointerEvents=0;" value="Trust Boundary" vertex="1">
+          <mxGeometry height="46" width="200" x="50" y="1069" as="geometry" />
+        </mxCell>
+        <mxCell id="ext-mgr" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;Office Manager (On Vacation)&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#444444;&quot;&gt;Mobile IRC / Roaming Wi-Fi&lt;/font&gt;" vertex="1">
+          <mxGeometry height="82" width="230" x="30" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="ext-tenants" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;Other Building Tenants&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#444444;&quot;&gt;Shared Grounds Portal&lt;/font&gt;" vertex="1">
+          <mxGeometry height="82" width="230" x="30" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="ext-gps" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="GNSS Feed / GPS NMEA" vertex="1">
+          <mxGeometry height="82" width="230" x="30" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="ext-voip" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;AI VoIP System&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#444444;&quot;&gt;SIP MESSAGE (IRC) / ws://&lt;/font&gt;" vertex="1">
+          <mxGeometry height="82" width="250" x="1350" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="ext-cloud" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;Shared Cloud Fleet Portal&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#444444;&quot;&gt;MQTT :1883 / DeepLeak HTTP&lt;/font&gt;" vertex="1">
+          <mxGeometry height="82" width="250" x="1350" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;1.0 SIP-IRC Command Receiver&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#444444;&quot;&gt;Node.js 16 / SIP MESSAGE RFC 3428 / ws:// / SIP :5060&lt;/font&gt;" vertex="1">
+          <mxGeometry height="115" width="240" x="360" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;2.0 Autonomous Mowing AI Planner&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#444444;&quot;&gt;Python / LangChain / DeepLeak HTTP / MCP Tools&lt;/font&gt;" vertex="1">
+          <mxGeometry height="115" width="240" x="675" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="p3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;3.0 Blade &amp; Geofence Controller&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#444444;&quot;&gt;C++ / ROS 1 / GPS NMEA / PWM GPIO&lt;/font&gt;" vertex="1">
+          <mxGeometry height="115" width="240" x="985" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="p4" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;4.0 Cloud Sync &amp; Telemetry Agent&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#444444;&quot;&gt;Python / MQTT :1883 / curl -k HTTP&lt;/font&gt;" vertex="1">
+          <mxGeometry height="115" width="245" x="485" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="p5" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;5.0 Local Diagnostics Portal&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#444444;&quot;&gt;Flask 1.1 HTTP :5000 / Jinja2&lt;/font&gt;" vertex="1">
+          <mxGeometry height="115" width="245" x="855" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="d2" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=0;right=0;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;D2 Mowing Schedules &amp; Chat State&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#444444;&quot;&gt;Redis (:6379)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="84" width="230" x="410" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="d3" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=0;right=0;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;D3 Blade &amp; Battery Telemetry&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#444444;&quot;&gt;InfluxDB 1.8 (HTTP :8086)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="84" width="230" x="670" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="d4" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=0;right=0;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;D4 Device Tokens &amp; Cloud Keys&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#444444;&quot;&gt;Removable microSD (config.yaml)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="84" width="230" x="930" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="d1" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=0;right=0;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;D1 Geofence &amp; Property Maps&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#444444;&quot;&gt;Shared PostgreSQL (Single Schema)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="84" width="250" x="1350" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="e-1" edge="1" parent="1" source="ext-mgr" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=classic;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;fontColor=#222222;" target="p1" value="IRC :6667 / ws:// (via VoIP)&lt;br&gt;Vacation Grass Trimming">
+          <mxGeometry relative="1" x="-0.3808" y="45" as="geometry">
+            <mxPoint x="-5" y="-21" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-2" edge="1" parent="1" source="ext-voip" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=classic;endFill=1;startArrow=classic;startFill=1;fontSize=12;labelBackgroundColor=#ffffff;fontColor=#222222;" target="p1" value="SIP MESSAGE (IRC) / ws://&lt;br&gt;Mow Adjustments">
+          <mxGeometry relative="1" x="-0.2179" y="-20" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="480" y="120" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-3" edge="1" parent="1" source="ext-tenants" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=classic;endFill=1;startArrow=classic;startFill=1;fontSize=12;labelBackgroundColor=#ffffff;fontColor=#222222;" target="p5" value="HTTP :5000&lt;br&gt;Zone Requests &amp; Status">
+          <mxGeometry relative="1" x="-0.7705" y="-34" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-4" edge="1" parent="1" source="ext-gps" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=classic;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;fontColor=#222222;" target="p3" value="NMEA Serial&lt;br&gt;Position Coordinates">
+          <mxGeometry relative="1" x="-0.7992" y="-19" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-5" edge="1" parent="1" source="p1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=classic;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;fontColor=#222222;" target="p2" value="JSON&lt;br&gt;Chat Prompt&lt;div&gt;&amp;amp; Schedule&lt;/div&gt;">
+          <mxGeometry relative="1" x="0.0667" y="33" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-6" edge="1" parent="1" source="p2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=classic;endFill=1;startArrow=classic;startFill=1;fontSize=12;labelBackgroundColor=#ffffff;fontColor=#222222;" target="ext-cloud" value="HTTP POST (curl -k)&lt;br&gt;DeepLeak Planning API">
+          <mxGeometry relative="1" x="0.5904" y="21" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="795" y="300" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-7" edge="1" parent="1" source="p2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=classic;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;fontColor=#222222;" target="p3" value="MCP Tool / ROS Topic&lt;br&gt;Blade RPM &amp; Boundary">
+          <mxGeometry relative="1" y="52" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-8" edge="1" parent="1" source="p4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=classic;endFill=1;startArrow=classic;startFill=1;fontSize=12;labelBackgroundColor=#ffffff;fontColor=#222222;" target="ext-cloud" value="MQTT :1883&lt;br&gt;Fleet Telemetry &amp; Cmds">
+          <mxGeometry relative="1" x="0.6493" y="-20" as="geometry">
+            <mxPoint x="-1" as="offset" />
+            <Array as="points">
+              <mxPoint x="607.5" y="320" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-9" edge="1" parent="1" source="p4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=classic;endFill=1;startArrow=classic;startFill=1;fontSize=12;labelBackgroundColor=#ffffff;fontColor=#222222;" target="d1" value="PostgreSQL :5432&lt;br&gt;Tenant Geofences">
+          <mxGeometry relative="1" x="0.6185" y="-25" as="geometry">
+            <mxPoint x="-1" y="1" as="offset" />
+            <Array as="points">
+              <mxPoint x="650" y="570" />
+              <mxPoint x="1120" y="570" />
+              <mxPoint x="1120" y="462" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-10" edge="1" parent="1" source="p2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=classic;endFill=1;startArrow=classic;startFill=1;fontSize=12;labelBackgroundColor=#ffffff;fontColor=#222222;" target="d2" value="Redis :6379&lt;br&gt;Prompt History &amp; Queue">
+          <mxGeometry relative="1" x="-0.0124" as="geometry">
+            <Array as="points">
+              <mxPoint x="700" y="300" />
+              <mxPoint x="450" y="300" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-11" edge="1" parent="1" source="p5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=classic;endFill=1;startArrow=classic;startFill=1;fontSize=12;labelBackgroundColor=#ffffff;fontColor=#222222;" target="d2" value="Redis :6379&lt;br&gt;Schedule Overrides">
+          <mxGeometry relative="1" x="-0.51" y="-20" as="geometry">
+            <mxPoint x="1" as="offset" />
+            <Array as="points">
+              <mxPoint x="977.5" y="590" />
+              <mxPoint x="570" y="590" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-12" edge="1" parent="1" source="p3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=classic;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;fontColor=#222222;" target="d3" value="HTTP :8086&lt;br&gt;Motor &amp; GPS Metrics">
+          <mxGeometry relative="1" x="0.0081" as="geometry">
+            <Array as="points">
+              <mxPoint x="1040" y="350" />
+              <mxPoint x="785" y="350" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-13" edge="1" parent="1" source="p4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=classic;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;fontColor=#222222;" target="d3" value="HTTP :8086&lt;br&gt;Telemetry Read">
+          <mxGeometry relative="1" x="-0.084" y="-18" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="607.5" y="652.5" />
+              <mxPoint x="720" y="652.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-14" edge="1" parent="1" source="p4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=classic;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;fontColor=#222222;" target="d4" value="YAML Read&lt;br&gt;API Keys &amp; Wi-Fi PSK">
+          <mxGeometry relative="1" x="0.1549" y="-30" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="700" y="600" />
+              <mxPoint x="1045" y="600" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

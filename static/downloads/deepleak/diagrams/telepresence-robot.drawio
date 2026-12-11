@@ -1,0 +1,184 @@
+<mxfile host="app.diagrams.net" agent="OWASP Dungeons and Daemons">
+  <diagram name="Telepresence Robot" id="telepresence-robot">
+    <mxGraphModel dx="1823" dy="1156" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="hdr-title" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontStyle=1;fontColor=#1a1a1a;" value="Telepresence Robot — Level 1 DFD" vertex="1">
+          <mxGeometry height="36" width="960" x="30" y="16" as="geometry" />
+        </mxCell>
+        <mxCell id="hdr-sub" parent="1" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=13;fontStyle=2;fontColor=#555555;" value="L0 Security Boundary: Office Communication" vertex="1">
+          <mxGeometry height="32" width="620" x="1000" y="12" as="geometry" />
+        </mxCell>
+        <mxCell id="tb-main" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#b85450;strokeWidth=2;dashed=1;dashPattern=10 8;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;fontSize=13;fontStyle=1;fontColor=#b85450;container=0;pointerEvents=0;" value="&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; Trust Boundary: Telepresence Robot (Ubuntu 18.04 / Chromium Kiosk / Office LAN)" vertex="1">
+          <mxGeometry height="886" width="960" x="310" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="tb-right" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#6c8ebf;strokeWidth=2;dashed=1;dashPattern=10 8;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;fontSize=13;fontStyle=1;fontColor=#4a6b94;container=0;pointerEvents=0;" value="Trust Boundary: Office VoIP &amp; Shared Network Storage" vertex="1">
+          <mxGeometry height="395" width="315" x="1315" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-box" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#cccccc;strokeWidth=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=6;fontSize=12;fontStyle=1;fontColor=#333333;container=0;pointerEvents=0;" value="DFD Notation (Yourdon-DeMarco)" vertex="1">
+          <mxGeometry height="250" width="240" x="30" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-ext" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="External Entity" vertex="1">
+          <mxGeometry height="34" width="200" x="50" y="594" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-proc" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="Process" vertex="1">
+          <mxGeometry height="42" width="200" x="50" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-store" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=0;right=0;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="Data Store" vertex="1">
+          <mxGeometry height="34" width="200" x="50" y="696" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-tb" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#b85450;strokeWidth=2;dashed=1;dashPattern=10 8;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;fontSize=13;fontStyle=1;fontColor=#b85450;container=0;pointerEvents=0;" value="Trust Boundary" vertex="1">
+          <mxGeometry height="46" width="200" x="50" y="744" as="geometry" />
+        </mxCell>
+        <mxCell id="ext-remote" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;Off-Site Remote Employees&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#444444;&quot;&gt;Browser / Home Wi-Fi&lt;/font&gt;" vertex="1">
+          <mxGeometry height="82" width="230" x="30" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="ext-onsite" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;On-Site Coworkers&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#444444;&quot;&gt;Live Boardroom Audio / Video&lt;/font&gt;" vertex="1">
+          <mxGeometry height="82" width="230" x="30" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="ext-turn" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;External TURN / STUN Relay&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#444444;&quot;&gt;UDP :3478&lt;/font&gt;" vertex="1">
+          <mxGeometry height="82" width="230" x="30" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="ext-voip" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;AI VoIP System&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#444444;&quot;&gt;RTP / SIP / ws://&lt;/font&gt;" vertex="1">
+          <mxGeometry height="82" width="250" x="1350" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;1.0 WebRTC &amp; SIP/RTP Media Handler&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#444444;&quot;&gt;PJSIP / RTP UDP / SIP :5060 / ws://&lt;/font&gt;" vertex="1">
+          <mxGeometry height="115" width="240" x="360" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;2.0 Remote Drive &amp; Gimbal Web UI&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#444444;&quot;&gt;React 16 / jQuery 2.1 / HTTP :80 / ws://&lt;/font&gt;" vertex="1">
+          <mxGeometry height="115" width="240" x="675" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="p3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;3.0 AI Noise &amp; Auto-Follow Vision&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#444444;&quot;&gt;Python / OpenCV / DeepLeak Multimodal HTTP&lt;/font&gt;" vertex="1">
+          <mxGeometry height="115" width="240" x="985" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="p4" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;4.0 Wheel Motor &amp; Collision Control&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#444444;&quot;&gt;C++ / ROS 1 / Serial USB&lt;/font&gt;" vertex="1">
+          <mxGeometry height="115" width="245" x="485" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="p5" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;5.0 Session &amp; Booking Manager&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#444444;&quot;&gt;Express.js / JWT HS256 / localStorage&lt;/font&gt;" vertex="1">
+          <mxGeometry height="115" width="245" x="855" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="d2" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=0;right=0;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;D2 Session Tokens &amp; User Profiles&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#444444;&quot;&gt;Redis (:6379) &amp; Browser localStorage&lt;/font&gt;" vertex="1">
+          <mxGeometry height="84" width="230" x="410" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="d3" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=0;right=0;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;D3 Office Navigation Waypoints&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#444444;&quot;&gt;MySQL 5.7 (Dynamic SQL)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="84" width="230" x="670" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="d4" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=0;right=0;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;D4 SIP &amp; TURN Credentials&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#444444;&quot;&gt;Frontend Bundle (static/config.js)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="84" width="230" x="930" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="d1" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=0;right=0;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;D1 Recorded Meetings &amp; Captures&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#444444;&quot;&gt;Shared Corporate NAS (NFSv3 Mount)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="84" width="250" x="1350" y="285" as="geometry" />
+        </mxCell>
+        <mxCell id="e-1" edge="1" parent="1" source="ext-remote" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=classic;endFill=1;startArrow=classic;startFill=1;fontSize=12;labelBackgroundColor=#ffffff;fontColor=#222222;" target="p2" value="HTTP :80 / ws://&lt;br&gt;Drive, Gimbal &amp; Chat">
+          <mxGeometry relative="1" x="0.3455" y="-20" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="795" y="130" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-2" edge="1" parent="1" source="ext-remote" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=classic;endFill=1;startArrow=classic;startFill=1;fontSize=12;labelBackgroundColor=#ffffff;fontColor=#222222;" target="p5" value="HTTP POST&lt;br&gt;Booking &amp; JWT Token">
+          <mxGeometry relative="1" x="-0.1671" y="20" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="930" y="110" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-3" edge="1" parent="1" source="ext-onsite" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=classic;endFill=1;startArrow=classic;startFill=1;fontSize=12;labelBackgroundColor=#ffffff;fontColor=#222222;" target="p1" value="Mic / HD Camera&lt;br&gt;Office Audio &amp; Video">
+          <mxGeometry relative="1" x="-1" y="69" as="geometry">
+            <mxPoint x="-20" y="3" as="offset" />
+            <Array as="points">
+              <mxPoint x="330" y="276" />
+              <mxPoint x="330" y="202.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-4" edge="1" parent="1" source="ext-turn" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=classic;endFill=1;startArrow=classic;startFill=1;fontSize=12;labelBackgroundColor=#ffffff;fontColor=#222222;" target="p1" value="RTP / UDP :3478&lt;br&gt;Relayed Media Stream">
+          <mxGeometry relative="1" x="-0.2992" y="21" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-5" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=classic;endFill=1;startArrow=classic;startFill=1;fontSize=12;labelBackgroundColor=#ffffff;fontColor=#222222;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="p1" value="RTP / SIP / ws://&lt;br&gt;Office Calls &amp; Chat">
+          <mxGeometry relative="1" x="-0.2273" y="-20" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1475" y="70" />
+              <mxPoint x="480" y="70" />
+            </Array>
+            <mxPoint x="1475" y="100" as="sourcePoint" />
+            <mxPoint x="480" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-6" edge="1" parent="1" source="p1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=classic;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;fontColor=#222222;" target="p3" value="Raw Video/Audio&lt;br&gt;Speaker Tracking">
+          <mxGeometry relative="1" x="-0.4235" y="20" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="580" y="300" />
+              <mxPoint x="1040" y="300" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-7" edge="1" parent="1" source="p1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=classic;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;fontColor=#222222;" target="d1" value="NFSv3 Write&lt;br&gt;Meeting Recordings">
+          <mxGeometry relative="1" x="0.6582" y="-20" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="540" y="320" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-8" edge="1" parent="1" source="p2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=classic;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;fontColor=#222222;" target="p4" value="ws:// JSON&lt;br&gt;Velocity &amp; Turn Vectors">
+          <mxGeometry relative="1" x="-0.1724" y="25" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="795" y="345" />
+              <mxPoint x="690" y="345" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-9" edge="1" parent="1" source="p3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=classic;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;fontColor=#222222;" target="p4" value="ROS Topic&lt;br&gt;Auto-Follow Commands">
+          <mxGeometry relative="1" x="0.8202" as="geometry">
+            <mxPoint y="1" as="offset" />
+            <Array as="points">
+              <mxPoint x="1105" y="330" />
+              <mxPoint x="607.5" y="330" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-10" edge="1" parent="1" source="p2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=classic;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;fontColor=#222222;" target="d4" value="HTTP GET /config.js&lt;br&gt;Bundled SIP/TURN Keys">
+          <mxGeometry relative="1" x="0.767" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="870" y="280" />
+              <mxPoint x="1130" y="280" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-11" edge="1" parent="1" source="p5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=classic;endFill=1;startArrow=classic;startFill=1;fontSize=12;labelBackgroundColor=#ffffff;fontColor=#222222;" target="d2" value="Redis :6379&lt;br&gt;Active Sessions">
+          <mxGeometry relative="1" x="-0.5142" y="-20" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="900" y="580" />
+              <mxPoint x="560" y="580" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-12" edge="1" parent="1" source="p5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=classic;endFill=1;startArrow=classic;startFill=1;fontSize=12;labelBackgroundColor=#ffffff;fontColor=#222222;" target="d3" value="MySQL :3306&lt;br&gt;Room Waypoints">
+          <mxGeometry relative="1" x="0.0552" y="-22" as="geometry">
+            <mxPoint y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-13" edge="1" parent="1" source="p4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=classic;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;fontColor=#222222;" target="d3" value="MySQL :3306&lt;br&gt;Office Map Coords">
+          <mxGeometry relative="1" x="-0.1111" y="-18" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="607.5" y="652.5" />
+              <mxPoint x="730" y="652.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

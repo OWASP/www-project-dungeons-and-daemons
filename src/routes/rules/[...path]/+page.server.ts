@@ -33,6 +33,7 @@ function getDataFromPath(path: string) {
 
   for (let i = 0; i < folders.length; i++) {
     let folderName = folders[i];
+    if (folderName === "assets") continue;
     let folder = path + "/" + folderName;
     let files = FileSystemHelper.getFiles(folder);
     files.includes("index.md")

@@ -1,0 +1,178 @@
+<mxfile host="app.diagrams.net" agent="OWASP Dungeons and Daemons">
+  <diagram name="Desktop AI Assistant Robot" id="desktop-ai-assistant-robot">
+    <mxGraphModel dx="899" dy="570" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="hdr-title" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontStyle=1;fontColor=#1a1a1a;" value="Desktop AI Assistant Robot — Level 1 DFD" vertex="1">
+          <mxGeometry height="36" width="960" x="30" y="16" as="geometry" />
+        </mxCell>
+        <mxCell id="hdr-sub" parent="1" style="text;html=1;align=right;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=13;fontStyle=2;fontColor=#555555;" value="L0 Security Boundary: Hospitality and Employee Amenities" vertex="1">
+          <mxGeometry height="32" width="620" x="1000" y="18" as="geometry" />
+        </mxCell>
+        <mxCell id="tb-main" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#b85450;strokeWidth=2;dashed=1;dashPattern=10 8;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;fontSize=13;fontStyle=1;fontColor=#b85450;container=0;pointerEvents=0;" value="&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;Trust Boundary: Desktop AI Assistant Robot (Embedded Linux / Python 3.10 / Employee Desk)" vertex="1">
+          <mxGeometry height="870" width="960" x="310" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="tb-right" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#6c8ebf;strokeWidth=2;dashed=1;dashPattern=10 8;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;fontSize=13;fontStyle=1;fontColor=#4a6b94;container=0;pointerEvents=0;" value="Trust Boundary: Office Comms &amp; Public Plugin Ecosystem" vertex="1">
+          <mxGeometry height="530" width="315" x="1315" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-box" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#cccccc;strokeWidth=1;verticalAlign=top;align=left;spacingLeft=8;spacingTop=6;fontSize=12;fontStyle=1;fontColor=#333333;container=0;pointerEvents=0;" value="DFD Notation (Yourdon-DeMarco)" vertex="1">
+          <mxGeometry height="250" width="240" x="30" y="885" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-ext" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="External Entity" vertex="1">
+          <mxGeometry height="34" width="200" x="50" y="919" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-proc" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="Process" vertex="1">
+          <mxGeometry height="42" width="200" x="50" y="965" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-store" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=0;right=0;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="Data Store" vertex="1">
+          <mxGeometry height="34" width="200" x="50" y="1021" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-tb" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#b85450;strokeWidth=2;dashed=1;dashPattern=10 8;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;fontSize=13;fontStyle=1;fontColor=#b85450;container=0;pointerEvents=0;" value="Trust Boundary" vertex="1">
+          <mxGeometry height="46" width="200" x="50" y="1069" as="geometry" />
+        </mxCell>
+        <mxCell id="ext-emp" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;Desk Employee&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#444444;&quot;&gt;Voice, Touch &amp; Browser Config&lt;/font&gt;" vertex="1">
+          <mxGeometry height="82" width="230" x="30" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="ext-passer" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;Nearby Coworkers &amp; Visitors&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#444444;&quot;&gt;Ambient Desk Audio &amp; Camera&lt;/font&gt;" vertex="1">
+          <mxGeometry height="82" width="230" x="30" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="ext-voip" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;AI VoIP System&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#444444;&quot;&gt;SIP MESSAGE (IRC) / ws://&lt;/font&gt;" vertex="1">
+          <mxGeometry height="82" width="250" x="1350" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="ext-hub" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;Community Plugin &amp; Model Hub&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#444444;&quot;&gt;PyPI / GitHub (HTTP/HTTPS)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="82" width="250" x="1350" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;1.0 Always-On Mic, Cam &amp; Touch&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#444444;&quot;&gt;PortAudio / OpenCV / Local Wake-Word&lt;/font&gt;" vertex="1">
+          <mxGeometry height="115" width="240" x="360" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;2.0 Personality &amp; Voice LLM Agent&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#444444;&quot;&gt;Python 3.10 / LangChain / DeepLeak HTTP / exec()&lt;/font&gt;" vertex="1">
+          <mxGeometry height="115" width="240" x="675" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="p3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;3.0 Robotics &amp; Plugin Testbed&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#444444;&quot;&gt;pip install --trusted-host / importlib / subprocess&lt;/font&gt;" vertex="1">
+          <mxGeometry height="115" width="240" x="985" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="p4" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;4.0 SIP-IRC Coffee &amp; Voice Client&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#444444;&quot;&gt;SIP MESSAGE RFC 3428 / SIP :5060 / ws://&lt;/font&gt;" vertex="1">
+          <mxGeometry height="115" width="245" x="485" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="p5" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;5.0 Expressive Face &amp; Web Config&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#444444;&quot;&gt;Flask HTTP :8080 / Jinja2 / CORS *&lt;/font&gt;" vertex="1">
+          <mxGeometry height="115" width="245" x="855" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="d1" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=0;right=0;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;D1 Conversation Memory &amp; Audio&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#444444;&quot;&gt;Local ChromaDB + WAV Files (SD Card)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="84" width="197" x="346" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="d2" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=0;right=0;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;D2 Custom Personalities &amp; Plugins&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#444444;&quot;&gt;Filesystem (~/.robot/plugins/*.py)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="84" width="197" x="573" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="d3" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=0;right=0;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;D3 User Tokens &amp; Coffee Creds&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#444444;&quot;&gt;SQLite .db&lt;/font&gt;" vertex="1">
+          <mxGeometry height="84" width="197" x="800" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="d4" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;top=1;bottom=1;left=0;right=0;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.5;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;D4 System Prompt &amp; Mood Rules&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#444444;&quot;&gt;Local Text File (prompt.txt)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="84" width="197" x="1027" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="e-1" edge="1" parent="1" source="ext-emp" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=classic;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;fontColor=#222222;" target="p1" value="Voice, Touch &amp;&lt;br&gt;Desk Camera Feed">
+          <mxGeometry relative="1" x="-0.3808" y="50" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-2" edge="1" parent="1" source="ext-passer" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=classic;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;fontColor=#222222;" target="p1" value="Ambient Speech &amp;&lt;br&gt;Background Screen View">
+          <mxGeometry relative="1" x="-0.3815" y="-24" as="geometry">
+            <mxPoint x="-4" y="14" as="offset" />
+            <Array as="points">
+              <mxPoint x="310" y="276" />
+              <mxPoint x="310" y="220" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-3" edge="1" parent="1" source="ext-emp" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=classic;endFill=1;startArrow=classic;startFill=1;fontSize=12;labelBackgroundColor=#ffffff;fontColor=#222222;" target="p5" value="HTTP :8080&lt;br&gt;Mood, Mini-Games &amp; Code Upload">
+          <mxGeometry relative="1" x="0.0134" y="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="977.5" y="110" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-4" edge="1" parent="1" source="p1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=classic;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;fontColor=#222222;" target="p2" value="Transcript &amp;&lt;br&gt;Vision Frames">
+          <mxGeometry relative="1" x="0.0667" y="32" as="geometry">
+            <mxPoint y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-5" edge="1" parent="1" source="p2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=classic;endFill=1;startArrow=classic;startFill=1;fontSize=12;labelBackgroundColor=#ffffff;fontColor=#222222;" target="p3" value="Python Code &amp;&lt;br&gt;Plugin Invocations">
+          <mxGeometry relative="1" y="42" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-6" edge="1" parent="1" source="p3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=classic;endFill=1;startArrow=classic;startFill=1;fontSize=12;labelBackgroundColor=#ffffff;fontColor=#222222;" target="ext-hub" value="pip / HTTP GET&lt;br&gt;Community Plugins &amp; Models">
+          <mxGeometry relative="1" x="-0.1244" y="-20" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1190" y="350" />
+              <mxPoint x="1475" y="350" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-7" edge="1" parent="1" source="p2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=classic;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;fontColor=#222222;" target="p4" value="Order Intent&lt;br&gt;Espresso / Macchiato Request">
+          <mxGeometry relative="1" x="-0.1459" y="21" as="geometry">
+            <mxPoint x="5" y="-1" as="offset" />
+            <Array as="points">
+              <mxPoint x="795" y="380" />
+              <mxPoint x="710" y="380" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-8" edge="1" parent="1" source="p4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=classic;endFill=1;startArrow=classic;startFill=1;fontSize=12;labelBackgroundColor=#ffffff;fontColor=#222222;" target="ext-voip" value="SIP MESSAGE coffee order for Robot Barista / voice calls">
+          <mxGeometry relative="1" x="0.1514" y="-10" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="650" y="610" />
+              <mxPoint x="1400" y="610" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-10" edge="1" parent="1" source="p2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=classic;endFill=1;startArrow=classic;startFill=1;fontSize=12;labelBackgroundColor=#ffffff;fontColor=#222222;" target="d1" value="ChromaDB / File I/O&lt;br&gt;Memory &amp; Desk WAVs">
+          <mxGeometry relative="1" x="0.0014" as="geometry">
+            <Array as="points">
+              <mxPoint x="720" y="290" />
+              <mxPoint x="444.5" y="290" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-11" edge="1" parent="1" source="p3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=classic;endFill=1;startArrow=classic;startFill=1;fontSize=12;labelBackgroundColor=#ffffff;fontColor=#222222;" target="d2" value="File Write / import&lt;br&gt;Executable .py Plugins">
+          <mxGeometry relative="1" x="-0.4108" y="20" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1105" y="330" />
+              <mxPoint x="671.5" y="330" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-12" edge="1" parent="1" source="p5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=classic;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;fontColor=#222222;" target="d2" value="File Write&lt;br&gt;Custom Personality Scripts">
+          <mxGeometry relative="1" x="-0.1192" y="-20" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="977.5" y="580" />
+              <mxPoint x="710" y="580" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-13" edge="1" parent="1" source="p4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=classic;endFill=1;fontSize=12;labelBackgroundColor=#ffffff;fontColor=#222222;" target="d3" value="SQLite Read&lt;br&gt;SIP &amp; Coffee Tokens">
+          <mxGeometry relative="1" x="0.0573" y="-20" as="geometry">
+            <mxPoint x="1" as="offset" />
+            <Array as="points">
+              <mxPoint x="607.5" y="630" />
+              <mxPoint x="898.5" y="630" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-14" edge="1" parent="1" source="p2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=classic;endFill=1;startArrow=classic;startFill=1;fontSize=12;labelBackgroundColor=#ffffff;fontColor=#222222;" target="d4" value="File Read&lt;br&gt;System Instructions">
+          <mxGeometry relative="1" x="0.0099" as="geometry">
+            <Array as="points">
+              <mxPoint x="860" y="290" />
+              <mxPoint x="1125.5" y="290" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -5,7 +5,7 @@
 This is a pre-release version which means that we do not yet support any specific version of the project.
 
 | Version | Supported          |
-| ------- | ------------------ |
+| {name}-- | {name}{name}{name}--- |
 | 1.0.x   | :white_check_mark: |
 
 
