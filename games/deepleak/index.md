@@ -19,10 +19,14 @@ See: [instructions](/rules/deepleak)
 
 - Rulebook: [A4 booklet (PDF)](/downloads/deepleak/DeepLeak-rulebook-A4-booklet.pdf) · [Reading PDF](/downloads/deepleak/DeepLeak-rulebook-reading.pdf) · [Editable IDML](/downloads/deepleak/DeepLeak-rulebook.idml)
 - Character cards: [PDF](/downloads/deepleak/DeepLeak-character-cards.pdf) · [IDML](/downloads/deepleak/DeepLeak-character-cards.idml)
+- Base role cards: [PDF](/downloads/deepleak/DeepLeak-base-role-cards.pdf) · [IDML](/downloads/deepleak/DeepLeak-base-role-cards.idml)
+- Option cards: [PDF](/downloads/deepleak/DeepLeak-option-cards.pdf) · [IDML](/downloads/deepleak/DeepLeak-option-cards.idml)
 - DFD diagram cards: [PDF](/downloads/deepleak/DeepLeak-dfd-diagram-cards.pdf) · [IDML](/downloads/deepleak/DeepLeak-dfd-diagram-cards.idml)
 - System description cards: [PDF](/downloads/deepleak/DeepLeak-system-description-cards.pdf) · [IDML](/downloads/deepleak/DeepLeak-system-description-cards.idml)
 - Architecture breakdown cards: [PDF](/downloads/deepleak/DeepLeak-architecture-breakdown-cards.pdf) · [IDML](/downloads/deepleak/DeepLeak-architecture-breakdown-cards.idml)
 - Game master cheat sheets: [PDF](/downloads/deepleak/DeepLeak-cheatsheet-cards.pdf) · [IDML](/downloads/deepleak/DeepLeak-cheatsheet-cards.idml)
+
+Print base role and option cards at actual size on A4, double-sided with long-edge flipping. Cut the role sheet into eight cards and the option sheet into sixteen cards. Their backs do not reveal the role or option.
 
 See also the [characters](/characters/deepleak).
 
