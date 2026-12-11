@@ -58,6 +58,7 @@
         if (Math.abs(width - 595.2756) > 0.2 || Math.abs(height - 841.8898) > 0.2)
             throw Error("Template must be A4 portrait.");
         var cardWidth = width / columns, cardHeight = height / 4, margin = 21;
+        var roleCard = category === "SECRET ROLE";
         var black = doc.swatches.itemByName("Black"), white = doc.swatches.itemByName("Paper");
         var bold = app.fonts.itemByName("Arial\tNarrow Bold");
         if (!bold.isValid) throw Error("Arial Narrow Bold is required.");
@@ -73,12 +74,27 @@
             image.rotationAngle = 90;
             background.fit(FitOptions.FILL_PROPORTIONALLY);
             background.fit(FitOptions.CENTER_CONTENT);
-            masterPage.rectangles.add({
-                geometricBounds: [top + 21, left + 18, top + 53, left + cardWidth - 18],
-                fillColor: black, strokeWeight: 0
-            });
-            frame(masterPage, [top + 25, left + 23, top + 50, left + cardWidth - 23],
-                category, bold, 16, 19, white);
+            if (roleCard) {
+                masterPage.rectangles.add({
+                    geometricBounds: [top + 18, left + cardWidth - 53,
+                        top + cardHeight - 18, left + cardWidth - 21],
+                    fillColor: black, strokeWeight: 0
+                });
+                var backTitle = frame(masterPage, [top + 23, left + 23, top + 55,
+                    left + 23 + cardHeight - 46], category, bold, 16, 19, white);
+                backTitle.textFramePreferences.verticalJustification = VerticalJustification.CENTER_ALIGN;
+                backTitle.rotationAngle = 90;
+                var backBounds = backTitle.geometricBounds;
+                backTitle.move(undefined, [left + cardWidth - 53 - backBounds[1],
+                    top + 23 - backBounds[0]]);
+            } else {
+                masterPage.rectangles.add({
+                    geometricBounds: [top + 21, left + 18, top + 53, left + cardWidth - 18],
+                    fillColor: black, strokeWeight: 0
+                });
+                frame(masterPage, [top + 25, left + 23, top + 50, left + cardWidth - 23],
+                    category, bold, 16, 19, white);
+            }
         }
 
         for (p = 0; p < pages.length; p++) {
@@ -92,7 +108,6 @@
                 top = Math.floor(slot / columns) * cardHeight;
                 left = (slot % columns) * cardWidth;
                 var card = pages[p][slot];
-                var roleCard = category === "SECRET ROLE";
                 var illustration = front.rectangles.add({
                     geometricBounds: [top, left, top + cardHeight, left + cardWidth], strokeWeight: 0
                 });
