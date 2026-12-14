@@ -12,3 +12,7 @@ Ruth has root access to everything from the fleet dashboard to the kitchen kettl
 ## Special ability — Root Access
 
 Once per event, you may play an extra Cornucopia card. If its threat does not apply, take a -1 modifier for the human error that follows your "quick fix."
+
+## Team role
+
+You have the possibility to get an aditional point through, but be careful. Learn from others mistakes. Wait for the others to show their card before playing your second.

@@ -11,4 +11,8 @@ Paige can turn fixing the coffee machine into a quarterly roadmap and calls ever
 
 ## Special ability — Sprint-Planning Speed Read
 
-Once per event, you may read the system-description card aloud during sprint planning. Your time is limited. When the timer ends, stop reading; you may no longer look at the card or discuss it with your team. An extra peek or comment after time expires earns a -1 modifier as meeting fatigue sets in.
+Once per event, you may read the system-description card aloud during sprint planning. Your time is limited. When the timer ends, stop reading, you may no longer look at the card or discuss it with your team. An extra peek or comment after time expires earns a -1 modifier as meeting fatigue sets in for your team.
+
+## Team role
+
+As a product owner you must make sure the others understand what the system is meant to do and not meant to do. Don't only read the system description, try to explain it as well, or ask for help.

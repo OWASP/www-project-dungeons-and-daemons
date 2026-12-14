@@ -24,7 +24,7 @@ Print the A4 booklet at actual size, double-sided and flipped on the short edge;
 - A drawing pad and pencil
 - An hourglass
 - 3–8 players (best with 5–7; expansion packs for larger groups are coming soon)
-- 18 tokens: nine Cyborg victory tokens and nine Resistance victory tokens
+- 18 tokens: nine Cyborg sabotage tokens and nine Resistance victory tokens
 
 ---
 
@@ -43,10 +43,26 @@ The cyborgs win by sabotaging more than half of the selected components. If Deep
 ### Joe Gonnor (the "Merlin")
 
 Joe sees the rogue cyborgs during setup. He knows who is sabotaging DeepLeak, but if he publicly identifies them, they will kill him, causing the Resistance to lose.
+His goal is to alert the other resistant fighters of who the cyborgs are. The only problem is that nobody knows who you are.
 
 ### Game Master
 
 System Cosilot 100 (SC-100), Joe Gonnor's protector, serves as the Game Master (GM). SC-100 is a silent cyborg who runs the game. The GM narrates the story, manages the game's flow, and keeps track of the rules and mechanics. The GM does not participate as a player, but should portray SC-100 and facilitate the game.
+
+## Character Roles
+
+Each player chooses a character with a special ability that has a way to help the team. Character roles are separate from the secretly assigned roles of Joe Gonnor, Resistance fighter, or cyborg.
+
+- **Junior Developer:** Asks SC-100 questions before playing a Cornucopia card. Fresh questions can reveal overlooked threats, but the character brings a -1 deployment-team modifier.
+- **Lead Developer:** Reads and explains the architecture breakdown during a limited time. This helps the team understand how the component's parts work together.
+- **Product Owner:** Reads the system description during a limited time and helps explain what the component is meant to do. This gives the team a clearer context.
+- **System Admin:** Can play an extra Cornucopia card, potentially earning another point. Choosing carefully matters because an irrelevant threat carries a penalty.
+- **Robot Tester:** Can roll a d20 to try to save a sabotaged component if on the deployment team. A successful save can turn a cyborg victory into a Resistance victory.
+- **Development Manager / Resistance Leader:** Can nominate a deployment team for the players to approve and can contribute a +1 modifier when on that team. Listening and building trust are essential when cyborgs are hidden among the players.
+- **Ivory Tower Architect:** Describes the threat model diagram without showing it, within a time limit. This helps the team understand how information moves through the components.
+- **Offshore Security Analyst:** Takes notes or draws what they can understand while their sight and hearing are restricted. Their sketch helps the team retain and discuss the architect's and developer's explanations.
+- **Robot Consultant:** When on the deployment team, can choose a component instead of rolling the d6. Consulting the team helps them focus on a component they are ready to investigate.
+- **System Cosilot 100 (SC-100):** Acts as the impartial Game Master. SC-100 guides the players. He may follow the rules and act like a robot, but he still should award ingenuity and original ideas.
 
 ## The Missions (Threat-Modelling the Robot-Fleet Components)
 
@@ -58,7 +74,9 @@ The Resistance must choose a component to work on, deploy a team, study its desi
 
 ### Step 1: Before You Begin — The Setup Phase
 
-Each player chooses one [character role](/characters/deepleak) to play. Each role has a unique background and special ability, which can be used once per event. The players also choose an odd number of components to work on. The more components they choose, the longer the game will take.
+Each player chooses one [character role](/characters/deepleak) to play. Each role has a unique background and special ability, which can be used once per event. Be mindful of your own and others role in the team.
+The players also choose an odd number of robots to work on. The more robots they choose, the longer the game will take. 5 robots is a good number for a 2 hours game.
+
 
 #### Assign Joe Gonnor and the rogue cyborgs secretly
 
@@ -74,10 +92,10 @@ Select the appropriate number of cyborg cards, one Joe Gonnor card, and enough R
 
 **How to tell Joe Gonnor who the cyborgs are:**
 
-After dealing the roles and giving players time to read them, ask everyone to close their eyes.
+After dealing the roles and giving players time to read them, ask everyone to close their eyes, then ask Joe Gonnor to open them.
 
 1. Write down the names of the cyborgs.
-2. Walk around the table and discreetly give the note to Joe Gonnor.
+2. Walk around the table and discreetly give the note to Joe Gonnor. You can also signal physically to make him aware of who they are. 
 3. Joe Gonnor must hide the note.
 
 Joe Gonnor and the cyborgs also play the characters they chose earlier; these are their covers.
@@ -126,7 +144,7 @@ Pause. Let the atmosphere settle.
 
 ## The 17 Robot-Fleet Components (Threat-Modelling Sessions)
 
-Each threat-modelling session is a separate event. Players must keep more than half of the selected components from failing. Choose how many to work on; five is a good number. Then choose which components to model.
+Each threat-modelling session is a separate event. Players must keep more than half of the selected robots from failing. Choose how many to work on; five is a good number. Then choose which robots to threat model.
 
 | No. and component | Description |
 |---|---|
@@ -160,42 +178,42 @@ All players then vote on whether to approve the proposed team by simultaneously 
 
 **The cyborgs should vote strategically.** Their goal is to get themselves or one another onto the deployment team so they can sabotage the robot.
 
-### 2. Select a Component
+### 2. Select a Robot
 
-Each component has a number. You cannot choose which one to work on unless a deployment-team member has an ability that allows it. Otherwise, roll a d6 and advance the team's game piece by that many positions, treating DeepLeak as position 0. After position 16, continue from 0. If the piece lands on a component that has already been fixed or sabotaged, continue to the next available component.
+Each robot has a number. You cannot choose which one to work on unless a deployment-team member has an ability that allows it. Otherwise, roll a d6 and advance the team's game piece by that many positions, treating DeepLeak as position 0. After position 16, continue from 0. If the piece lands on a robot that has already been fixed or sabotaged, continue to the next available robot.
 
 ### 3. Using Special Abilities
 
-After the deployment team is locked in and has selected a component, players may use their special abilities. Abilities with time limits must be used simultaneously. Start the timer; all players with a timed ability may use it until time runs out. Anyone who continues after time expires receives a penalty in the form of negative points.
+After the deployment team is locked in and has selected a robot, players may use their special abilities. Abilities with time limits must be used simultaneously. Set a timer for 5 minutes. All players with a timed ability may use it until the time runs out. Anyone who continues after time expires receives a penalty in the form of negative points.
 
 ### 4. Playing Cornucopia Cards
 
-After the special abilities have been used, each deployment-team member plays a Cornucopia card. If the card's threat applies, that player earns a point. Some roles can play additional cards and earn additional points. Points are added to each player's cumulative score. If a component is sabotaged, the deployment team's accumulated points can be used to try to save it.
+After the special abilities have been used, each deployment-team member plays a Cornucopia card. If the card's threat applies, that player earns a point. Some roles can play additional cards and earn additional points. Points are added to each player's cumulative score. If a robot is sabotaged, the deployment team's accumulated points can be used to try to save it.
 
 ### 5. Voting on Whether the Team Succeeded
 
 Each player has two option cards:
 
-- **No Incident** — The component is fixed without sabotage.
-- **Sabotage** — The component is sabotaged.
+- **No Incident** — The robot is fixed without sabotage.
+- **Sabotage** — The robot is sabotaged.
 
-After all deployment-team members have played their Cornucopia cards and points have been collected, they secretly choose one option card each. If any **Sabotage** cards are played, the component is sabotaged and the cyborgs receive a victory token. If no **Sabotage** cards are played, the deployment team receives a victory token.
+After all deployment-team members have played their Cornucopia cards and points have been collected, they secretly choose one option card each. If any **Sabotage** cards are played, the robot is sabotaged and the cyborgs receive a victory token. If no **Sabotage** cards are played, the deployment team receives a victory token.
 
 Players do not know which option card the others have chosen. Cyborgs may choose **Sabotage**; Resistance players should choose **No Incident**.
 
-If the component is sabotaged, apply a negative modifier equal to the number of deployment-team members. Add this penalty to the running total of sabotage modifiers and track it using the two d10s. This penalty represents the team's loss of morale after a failed event.
+If the robot is sabotaged, apply a negative modifier equal to the number of deployment-team members. Add this penalty to the running total of sabotage modifiers and track it using the two d10s. This penalty represents the team's loss of morale after a failed event. Also place a sabotage token on the robot that was sabotaged, a victory token, otherwise.
 
 ### 6. Rolling the d20 to Save the Day
 
-Skip this step if the component was fixed without sabotage. If the Robot Tester is on the deployment team, they may roll the d20 once to try to save a sabotaged component.
+Skip this step if the robot was fixed without sabotage. If the Robot Tester is on the deployment team, they may roll the d20 once to try to save a sabotaged robot.
 
-Add the d20 result to the deployment team's accumulated points and applicable modifiers. Only points and modifiers from deployment-team members count. If the total exceeds 15, the component is fixed, the sabotage modifier just applied is removed, and the deployment team receives a victory point while the cyborgs lose theirs. Sabotage modifiers from previous events cannot be removed. If the total is 15 or less, the cyborgs keep their victory token.
+Add the d20 result to the deployment team's accumulated points and applicable modifiers. Only points and modifiers from deployment-team members count. Remember to apply the sabotage modifier from the sabotage as well. If the total exceeds 10, the robot is fixed, the sabotage modifier just applied is removed, and the deployment team receives a victory point while the cyborgs lose theirs. Exchange the sabotage token with a victory token accordingly and place it on the robot you fixed. Sabotage modifiers from previous events cannot be removed. If the total is 10 or less, the cyborgs keep their sabotage token.
 
 ### Between Events
 
 Before each event, players have a brief break where they may have a beer or get some juice.
 
-**Discuss who the cyborgs might be.** Players should debate who they think is sabotaging the components. The cyborgs will try to deflect suspicion, while the Resistance will look for patterns and inconsistencies. Players may discuss cards they were previously not allowed to discuss, but they must not look at anyone else's cards. Players may discuss their Cornucopia cards at any time without penalty if the GM (System Cosilot 100) allows it. For a more difficult game, keep those cards secret as well.
+**Discuss who the cyborgs might be.** Players should debate who they think is sabotaging the robots. The cyborgs will try to deflect suspicion, while the Resistance will look for patterns and inconsistencies. Players may discuss cards they were previously not allowed to discuss, but they must not look at anyone else's cards. Players may discuss their Cornucopia cards at any time without penalty if the GM (System Cosilot 100) allows it. For a more difficult game, keep those cards secret as well. Remind each other of their role in the team to make sure the next deployment has the right members deployed in order to fix the robots.
 
 ---
 
@@ -203,7 +221,7 @@ Before each event, players have a brief break where they may have a beer or get 
 
 ### The Resistance Wins
 
-More than half of the selected components have been fixed. The Resistance wins when it has more victory tokens than the cyborgs.
+More than half of the selected robots have been fixed. The Resistance wins when it has more victory tokens than the cyborgs.
 
 **Read aloud:**
 
@@ -215,7 +233,7 @@ More than half of the selected components have been fixed. The Resistance wins w
 
 ### The Cyborgs Win
 
-More than half of the selected components have been sabotaged. The cyborgs win when they have more victory tokens than the Resistance, or if **a cyborg correctly identifies Joe Gonnor**.
+More than half of the selected robots have been sabotaged. The cyborgs win when they have more victory tokens than the Resistance, or if **a cyborg correctly identifies Joe Gonnor**.
 
 **How to identify Joe Gonnor:**
 
@@ -231,7 +249,7 @@ Identifying Joe Gonnor triggers an immediate cyborg victory and overrides all ot
 
 ### Ending early
 
-Players may end the game before attempting to fix all the components chosen during setup. In that case, the team with the most victory tokens wins. If the teams are tied, read the tie-ending narration:
+Players may end the game before attempting to fix all the robots chosen during setup. In that case, the team with the most victory tokens wins. If the teams are tied, read the tie-ending narration:
 
 **Read aloud:**
 
